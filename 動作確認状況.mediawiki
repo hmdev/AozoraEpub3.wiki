@@ -3,9 +3,9 @@
 |-
 |Kobo ||本文挿絵閲覧可<br />拡張子を '''.kepub.epub''' に<br />文字が□になったらフォントを一旦変更<br />改ページのない長いxhtmlは表示が重いまたはフリーズ注意<br />.kepubの栞用span出力設定が必要<br />.epubだとスタイル微妙で目次が使えないが動作は軽い？<br />最後に改ページが無いとフリーズ？
 |-
-|Sony Reader || 本文挿絵閲覧可？<br />そこそこ重いらしい<br />改ページのない長いxhtmlは表示できない
+|Sony Reader || 本文挿絵閲覧可<br />余白等がずれる？<br/>表示は結構重いらしい<br />改ページのない長いxhtmlは表示できない
 |-
-|[http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765261 Kindle Previewer] (Win) ||本文挿絵閲覧可<br />mobiに変換される<br />たまに変換できない場合もある(未対応外字？)<br />改ページのない長いxhtmlもOK(mobiだから？)<br />表紙・目次とかのボタンはエラー
+|[http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765261 Kindle Previewer] (Win)<br/>(kindolegen) ||本文挿絵閲覧可<br />mobiに変換される<br />たまに変換できない場合もある(未対応の外字がある場合？)<br />改ページのない長いxhtmlもOK(mobiだから？)<br />表紙・目次等はエラー→ePub2形式で用意する
 |-
 |Kinoppy (Android) || 本文挿絵閲覧可<br />改ページのない長いxhtmlは表示できない<br />非対応外字の後ろが行末まで文字化け<br />罫囲みが出ない
 |-
