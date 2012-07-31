@@ -1,0 +1,22 @@
+;'''動作確認状況'''
+{|
+|-
+|Kobo ||本文挿絵閲覧可<br />拡張子を '''.kepub.epub''' に<br />文字が□になったらフォントを一旦変更<br />改ページのない長いxhtmlは表示が重いまたはフリーズ注意<br />.kepubの栞用span出力設定が必要<br />.epubだとスタイル微妙で目次が使えないが動作は軽い？<br />最後に改ページが無いとフリーズ？
+|-
+|Sony Reader || 本文挿絵閲覧可？<br />そこそこ重いらしい<br />改ページのない長いxhtmlは表示できない
+|-
+|[http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765261 Kindle Previewer] (Win) ||本文挿絵閲覧可<br />mobiに変換される<br />たまに変換できない場合もある(未対応外字？)<br />改ページのない長いxhtmlもOK(mobiだから？)<br />表紙・目次とかのボタンはエラー
+|-
+|Kinoppy (Android) || 本文挿絵閲覧可<br />改ページのない長いxhtmlは表示できない<br />非対応外字の後ろが行末まで文字化け<br />罫囲みが出ない
+|-
+|[http://readium.org/ Readium] (Win Chrome) ||本文挿絵閲覧可<br />外字が強力(いくつか文字が横向き)
+|-
+|[http://espur.jp/ espur Bookshelf] (Win) ||本文挿絵閲覧可<br />斜体がずれる<br />縦傍線がずれる
+|-
+|[http://code.google.com/p/epub-revision/wiki/EPUBCheck3 EpubCheck3] (Java) ||mimetypeのバイナリ位置のみエラー検出<br/>commons.compressでの圧縮だと5バイトずれる？<br/>他はエラー無し
+|}
+
+他の端末での動作報告募集中。
+ePubファイル内のスタイル等の修正方法も指摘あればお願いします。
+css等調整してもらえば機種向けに切り替えできるようにします。
+青空注記変換で本文が消えてしまう等あれば、状況と消えた部分の文書の情報連絡ください。
