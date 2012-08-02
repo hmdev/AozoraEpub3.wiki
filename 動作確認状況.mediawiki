@@ -14,6 +14,8 @@
 |[http://espur.jp/ espur Bookshelf] (Win) ||本文挿絵閲覧可<br />斜体がずれる<br />縦傍線がずれる<br/>画像調整が効かない
 |-
 |[http://code.google.com/p/epubcheck/ EpubCheck 3.0] (Java) ||エラーチェック用ツール<br/>mimetypeのバイナリ位置のみエラー検出<br/>commons.compressでの圧縮だと5バイトずれる？<br/>他はエラー無し
+|-
+|EPUBReader (Firefox Addon)<br/>非推奨 ||縦書きできない<br/>字下げ等全く駄目<br/>目次が数字のみ
 |}
 
 :電子書籍端末での動作報告募集中。
