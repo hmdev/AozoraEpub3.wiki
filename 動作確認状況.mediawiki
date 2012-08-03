@@ -2,9 +2,9 @@
 ［］内はレンダリングエンジン名
 {|
 |-
-|Kobo Touch<br/>.kepub:［[http://jp.access-company.com/products/dpub/bookreader/ NetFront]］<br/>.epub:［RMSDK］ ||○ 本文挿絵閲覧可<br />拡張子を '''.kepub.epub''' に<br />文字が□になったらフォントを一旦変更<br />改ページのない長いxhtmlは表示が重いまたはフリーズ注意<br />.kepubの栞用span出力設定が必要(NetFront)<br />.epubだとスタイル微妙だけど動作は軽い？(RMSDK系)<br />最後に改ページが無いとフリーズ？
+|Kobo Touch<br/>.kepub:［[http://jp.access-company.com/products/dpub/bookreader/ NetFront]］<br/>.epub:［RMSDK］ ||○ 本文挿絵閲覧可<br />拡張子を '''.kepub.epub''' に<br/>文字が□になったらフォントを一旦変更<br />改ページのない長いxhtmlは表示が重いまたはフリーズ注意<br />.kepubの栞用span出力設定が必要(NetFront)<br />.epubだとスタイル微妙だけど動作は軽い？(RMSDK系)<br />最後に改ページが無いとフリーズ？
 |-
-|Sony Reader<br/>［RMSDK］？ ||？ 本文挿絵閲覧可<br />余白等がずれる？<br/>表示は結構重め<br />改ページのない長いxhtmlは表示できない<br />目次はtoc.ncx
+|Sony Reader<br/>2.0.02.06220<br/>［RMSDK］ ||○ 本文挿絵閲覧可<br />Adobe Digital Editionsと全く同じ表示<br/>改ページのない長いxhtmlは表示できない？<br/>画像は自動縮小されずはみ出る<br/>UTF拡張領域は表示されない<br/>目次はtoc.ncx
 |-
 |[http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765261 Kindle Previewer] (Win) ||◎ 本文挿絵閲覧可<br />KindleGenでmobiに変換される (ファイルサイズは10倍程度)<br />ファイル名にダメ文字があると変換できない<br />改ページのない長いxhtmlもOK (mobiだから？)<br />目次はtoc.ncx
 |-
@@ -12,7 +12,7 @@
 |-
 |[http://readium.org/ Readium] (Win Chrome)<br/>［[http://jp.access-company.com/products/dpub/bookreader/ NetFront]］ ||◎ 本文挿絵閲覧可<br />ほぼ問題なく表示される<br/>外字が強力(いくつか文字が横向き)<br/>3文字以上縦中横不可
 |-
-|[http://labs.adobe.com/technologies/digitaleditions1-8/ Adobe Digital Editions]<br/> 1.8.3 (Win)<br/>［RMSDK］ ||◎ 本文挿絵閲覧可<br/>縦書きOK<br/>画像幅max-width:100%が効かず切れる<br/>傍線が左右逆<br/>div連続だと次ページ開始になる<br/>目次はtoc.ncx
+|[http://labs.adobe.com/technologies/digitaleditions1-8/ Adobe Digital Editions]<br/> 1.8.3 (Win)<br/>［RMSDK］ ||○ 本文挿絵閲覧可<br/>縦書きOK<br/>画像幅max-width:100%が効かず切れる<br/>傍線が左右逆<br/>div連続だと次ページ開始になる<br/>目次はtoc.ncx
 |-
 |[http://espur.jp/ espur Bookshelf] (Win) ||△ 本文挿絵閲覧可<br />斜体がずれる<br />縦傍線が横向きでずれる<br/>画像幅max-width:100%が効かず次ページに表示される<br/>目次非対応？
 |-
