@@ -11,7 +11,7 @@
 |-
 |[http://readium.org/ Readium] (Win Chrome) ||◎ 本文挿絵閲覧可<br />ほぼ問題なく表示される<br/>外字が強力(いくつか文字が横向き)<br/>3文字以上縦中横不可
 |-
-|[http://labs.adobe.com/technologies/digitaleditions1-8/ Adobe Digital Editions]<br/> 1.8.3 (Win) |◎ 本文挿絵閲覧可<br/>縦書きOK<br/>画像幅max-width:100%が効かず切れる<br/>傍線が左右逆<br/>目次はtoc.ncx
+|[http://labs.adobe.com/technologies/digitaleditions1-8/ Adobe Digital Editions]<br/> 1.8.3 (Win) ||◎ 本文挿絵閲覧可<br/>縦書きOK<br/>画像幅max-width:100%が効かず切れる<br/>傍線が左右逆<br/>目次はtoc.ncx
 |-
 |[http://espur.jp/ espur Bookshelf] (Win) ||△ 本文挿絵閲覧可<br />斜体がずれる<br />縦傍線が横向きでずれる<br/>画像幅max-width:100%が効かず次べー時に表示される<br/>目次無し？
 |-
