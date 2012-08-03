@@ -2,7 +2,7 @@
 ［］内はレンダリングエンジン名
 {|
 |-
-|Kobo Touch<br/>.kepub:［[http://jp.access-company.com/products/dpub/bookreader/ NetFront]］<br/>.epub:［RMSDK］ ||○ 本文挿絵閲覧可<br />拡張子を '''.kepub.epub''' に<br/>文字が□になったらフォントを一旦変更<br />改ページのない長いxhtmlは読み込みに時間がかかる(点滅)<br />.kepubの栞用span出力設定が必要(NetFront)<br />.epubだとスタイル微妙だけど動作は軽い？(RMSDK系)<br />最後に改ページが無いとフリーズ？
+|Kobo Touch<br/>.kepub:［[http://jp.access-company.com/products/dpub/bookreader/ NetFront]］<br/>.epub:［RMSDK］ ||○ 本文挿絵閲覧可<br />拡張子を '''.kepub.epub''' に<br/>文字が□になったらフォントを一旦変更<br />改ページのない長いxhtmlは読み込みに時間がかかる(点滅)<br />.kepubの栞用span出力設定が必要<br />.epubだとスタイル微妙だけど動作は軽い？<br />最後に改ページが無いとフリーズ？
 |-
 |Sony Reader T1<br/>2.0.02.06220<br/>［RMSDK］ ||○ 本文挿絵閲覧可<br />Adobe Digital Editionsと基本同じ<br/>改ページのない長いxhtmlも読み込み待ち無し<br/>セクション2ページ目以降の右端ルビが切れる<br/>（余白自動でも削れるのでReaderのバグ？）<br/>傍線が左右逆 左傍点不可<br/>max-width:100%が効かない<br/>画像100％でも少し余白あり<br/>UTF-32領域は表示されない<br/>目次はtoc.ncx<br/>表紙は先頭ページ？指定方法不明
 
