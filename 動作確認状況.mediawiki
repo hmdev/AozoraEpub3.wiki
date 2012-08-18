@@ -2,7 +2,7 @@
 ［］内はレンダリングエンジン名
 {|
 |-
-|Kobo Touch<br/>(拡張子が.kepub.epubの場合)<br/>［[http://jp.access-company.com/products/dpub/bookreader/ NetFront]］ ||◎ 本文挿絵閲覧可<br />拡張子を '''.kepub.epub''' にするとNetFrontエンジン<br/>文字が□になったらフォントを一旦変更<br />△ .kepubは改ページのない長いxhtmlは読み込みに時間がかかる(画面点滅)<br/>点滅中もページ送りできるが終わったら章の最初に戻る<br />.kepubは栞用span出力設定が必要<br/>追加フォント使用時UTF-8領域の外字フォントが小さい<br/>UTF-32領域文字は空白になる<br/>ファイル名にUTF16文字があると開けない<br/>上下にメニュー分の余白が付く(cssでの行間指定等は効かない)<br/>画像は100%指定で余白無し表示可<br/>○ 大きい画像はmax-width:100%でページ内で縮小表示(拡大してスクロール可能)<br/>ページ左右中央はtableタグで可能
+|Kobo Touch<br/>(拡張子が.kepub.epubの場合)<br/>［[http://jp.access-company.com/products/dpub/bookreader/ NetFront]］ ||◎ 本文挿絵閲覧可<br />拡張子を '''.kepub.epub''' にするとNetFrontエンジン<br/>文字が□になったらフォントを一旦変更<br/>△ 改ページのない長いxhtmlは読み込みに時間がかかる(画面点滅)<br/>点滅中もページ送りできるが終わったら章の最初に戻る<br/>栞用にID付きのタグ出力が必要(id="kobo.1.1"形式)<br/>追加フォント使用時はUTF-16領域の外字フォントがデフォルトフォントになり小さく表示される<br/>UTF-32領域文字は空白になる<br/>ファイル名先頭にダメ文字があると転送できない<br/>ファイル名にUTF-16文字があると開けない<br/>上下にメニュー分の余白が付く(cssでの余白行間指定等は効かない)<br/>画像は100%指定で余白無し表示可<br/>○ 大きい画像はmax-width:100%でページ内で縮小表示(拡大してスクロール可能)<br/>ページ左右中央はtableタグで可能
 |-
 |Kobo Touch<br/>(拡張子が.epubの場合)<br/>［RMSDK?］<br/>非推奨 ||× 余白の調整が変<br/>ページめくりが必ず左→右<br/>点滅はないがページ送りはもっさり<br/>cssでの余白や行間の調整は可能？<br/>目次はtoc.ncx
 |-
@@ -11,9 +11,9 @@
 }
 body { font-family: "CustomFont"; }</pre>　で相対位置にフォントおいて一緒に圧縮<br/>　(フォントの分サイズが大きくなるのと最初の読み込みに少しかかる)<br/>相対パス指定でePub外のフォント利用は無理？<br/>font-familyに適当なフォント指定でゴシックにはできる<br/>ページ左右中央はdisplay:table-cellのdivで可能
 |-
-|[http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765261 Kindle Previewer] (Win) ||◎ 本文挿絵閲覧可<br />KindleGenでmobiに変換される (ファイルサイズは10倍程度)<br/>画像はページ内に縮小される<br/>ファイル名にダメ文字があると変換できない<br/>改ページのない長いxhtmlもOK (mobiだから？)<br />目次はtoc.ncx<br/>表紙と目次ページはguideで指定したxhtml
+|[http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765261 Kindle Previewer] (Win) ||◎ 本文挿絵閲覧可<br/>KindleGenでmobiに変換される (ファイルサイズは10倍程度)<br/>画像はページ内に縮小される<br/>ファイル名にダメ文字があると変換できない<br/>改ページのない長いxhtmlもOK (mobiだから？)<br/>目次はtoc.ncx<br/>表紙と目次ページはguideで指定したxhtml
 |-
-|Kinoppy (Android) ||△ 本文挿絵閲覧可<br />改ページのない長いxhtmlは表示できない<br />非対応外字の後ろが行末まで文字化け<br />罫囲みが出ない
+|Kinoppy (Android) ||△ 本文挿絵閲覧可<br />改ページのない長いxhtmlは表示できない<br/>非対応外字の後ろが行末まで文字化け<br />罫囲みが出ない
 |-
 |[http://readium.org/ Readium] (Win Chrome)<br/>［[http://jp.access-company.com/products/dpub/bookreader/ NetFront]］ ||◎ 本文挿絵閲覧可<br />ほぼ問題なく表示される<br/>外字が強力(いくつか文字が横向き)<br/>3文字以上縦中横不可
 |-
