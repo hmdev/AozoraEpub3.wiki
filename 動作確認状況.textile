@@ -1,19 +1,19 @@
 *ePub3動作確認状況*
 ［］内はレンダリングエンジン名
 
-|Kobo Touch<br/>(拡張子が.kepub.epubの場合)<br/>［ "NetFront":http://jp.access-company.com/products/dpub/bookreader/ ］|◎ 本文挿絵閲覧可<br/>△ 改ページのない長いxhtmlは読み込みに時間がかかる(画面点滅)<br/>点滅中もページ送りできるが終わったら章の最初に戻る<br/>栞用にID付きのタグ出力が必要(id="kobo.1.1"形式)<br/>追加フォント使用時はUTF-16領域の外字フォントがデフォルトフォントになり小さく表示される<br/>UTF-32領域文字は表示されず空白になる<br/>ファイル名先頭にダメ文字があると転送できない<br/>ファイル名にUTF-16文字があると開けない<br/>上下にメニュー分の余白が付く(cssでの余白行間指定等は効かない)<br/>画像は100%指定で余白無し表示可<br/>○ 大きい画像はmax-width:100%でページ内で縮小表示<br/>(拡大してスクロール可能2画面まで)<br/>文字が□になったらフォントを一旦変更|
+|Kobo Touch<br/>(拡張子が.kepub.epubの場合)<br/>［ "NetFront":http://jp.access-company.com/products/dpub/bookreader/ ］|本文挿絵閲覧可<br/>△ 改ページのない長いxhtmlは読み込みに時間がかかる(画面点滅)<br/>点滅中もページ送りできるが終わったら章の最初に戻る<br/>栞用にID付きのタグ出力が必要(id="kobo.1.1"形式)<br/>追加フォント使用時はUTF-16領域の外字フォントがデフォルトフォントになり小さく表示される<br/>× 4バイト(UTF-32)文字があると文字の後ろから行末まで表示されなくなる<br/>ファイル名先頭にダメ文字があると転送できない<br/>ファイル名にUTF-16文字があると開けない<br/>上下にメニュー分の余白が付く(cssでの余白行間指定等は効かない)<br/>画像は100%指定で余白無し表示可<br/>○ 大きい画像はmax-width:100%でページ内で縮小表示<br/>(拡大してスクロール可能2画面まで)<br/>文字が□になったらフォントを一旦変更|
 |Kobo Touch<br/>(拡張子が.epubの場合)<br/>［ RMSDK? ］<br/>非推奨 |× 左側の余白が広くなる<br/>ページめくりが必ず左→右<br/>点滅はないがページ送りはもっさり<br/>cssでの余白や行間の調整は可能？<br/>目次はtoc.ncx|
-|Sony Reader T1<br/>2.0.02.06220<br/>［ "RMSDK":http://www.est.co.jp/adobe/armsdk/ ］|○ 本文挿絵閲覧可 (Adobe Digital Editionsとほぼ同じ)<br/>○ 長い文書でも読み込みが速い<br/>　(改行は&lt;br/&gt;ではなく&lt;p&gt;&lt;/p&gt;にしないと激重）<br/>下のページ数は圧縮時のxhtmlのKB<br/>傍線が左右逆→border指定なら問題なし<br/>左傍点、太字、斜体不可<br/>UTF-32領域文字は□になる<br/>目次はtoc.ncx<br/>表紙は先頭ページ？（先頭ページにしない表紙の指定方法不明）<br/>画像100%指定でも若干余白が出る<br/>画像のmax-width:100%が効かず横にはみ出す（スクロールも閲覧もできない？）<br/>スタイルでページ余白と行間調整変更可能（右余白が0だとルビが切れる）<br/>フォント指定方法はREADER/fontsにファイルをおいてcssで以下のパス指定で可能
+|Sony Reader T1<br/>2.0.02.06220<br/>［ "RMSDK":http://www.est.co.jp/adobe/armsdk/ ］|本文挿絵閲覧可 (Adobe Digital Editionsとほぼ同じ)<br/>○ 長い文書でも読み込みが速い<br/>　(改行は&lt;br/&gt;ではなく&lt;p&gt;&lt;/p&gt;にしないと激重）<br/>下のページ数は圧縮時のxhtmlのKB<br/>傍線が左右逆→border指定なら問題なし<br/>左傍点、太字、斜体不可<br/>△ 4バイト(UTF-32)文字は□になる<br/>○ JIS漢字は4バイト文字でも表示可能<br/>目次はtoc.ncx<br/>表紙は先頭ページ？（先頭ページにしない表紙の指定方法不明）<br/>画像100%指定でも若干余白が出る<br/>画像のmax-width:100%が効かず横にはみ出す（スクロールも閲覧もできない？）<br/>サイズの大きい画像(2400x1600等)は表示されず空白ページ<br/>pageのスタイルでページ余白と行間調整変更可能（右余白が0だとルビが切れる）<br/>フォント指定は READER/fonts にファイルをおいてcssで以下のパス指定で可能
 <pre><code>@font-face {
   font-family: "CustomFont";
   src: url("res:///ebook/fonts/../../mnt/sdcard/fonts/Dfpaburi.ttc");
 }
-body { font-family: "CustomFont"; }</code></pre>font-familyに"MSゴシック"指定でゴシックにはできる |
+body { font-family: "CustomFont"; }</code></pre>font-familyに"MSゴシック"や存在しないフォントを指定でゴシック体表示になる |
 |"Kindle Previewer":http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765261 (Win)<br/>［ Webkit? ］ |◎ 本文挿絵閲覧可<br/>KindleGenでmobiに変換される (ファイルサイズは10倍程度)<br/>画像はページ内に縮小される<br/>ファイル名にダメ文字があると変換できない<br/>改ページのない長いxhtmlもOK (mobiだから？)<br/>目次はtoc.ncx<br/>表紙と目次ページはguideで指定したxhtml|
 |Kinoppy (Android) |△ 本文挿絵閲覧可<br />改ページのない長いxhtmlは表示できない<br/>非対応外字の後ろが行末まで文字化け<br />罫囲みが出ない|
-|"Readium":http://readium.org/ (Win Chrome)<br/>［ "NetFront":http://jp.access-company.com/products/dpub/bookreader/ ］|◎ 本文挿絵閲覧可<br/>外字が強力(いくつか文字が横向き)<br/>3文字以上縦中横不可<br/>ローマ数字の強制縦中横で回転が変|
-|"Adobe Digital Editions":http://labs.adobe.com/technologies/digitaleditions1-8/ <br/> 1.8.3 (Win)<br/>［ RMSDK ］ |○ 本文挿絵閲覧可<br/>傍線が左右逆 左傍点不可<br/>画像のmax-width:100%が効かない<br/>div連続だと次ページ開始になる<br/>目次はtoc.ncx<br/>表紙は先頭ページ|
-|"FUSEe β":http://beta.fusee.jp/ (Win)<br/>［ ? ] |○ 本文挿絵閲覧可<br />斜体不可<br/>調査中|
+|"Readium":http://readium.org/ (Win Chrome)<br/>［ "NetFront":http://jp.access-company.com/products/dpub/bookreader/ ］|本文挿絵閲覧可<br/>外字が強力(いくつか文字が横向き)<br/>3文字以上縦中横不可<br/>ローマ数字の強制縦中横で回転が変|
+|"Adobe Digital Editions":http://labs.adobe.com/technologies/digitaleditions1-8/ <br/> 1.8.3 (Win)<br/>［ RMSDK ］ |本文挿絵閲覧可<br/>傍線が左右逆 左傍点不可<br/>画像のmax-width:100%が効かない<br/>div連続だと次ページ開始になる<br/>目次はtoc.ncx<br/>表紙は先頭ページ|
+|"FUSEe β":http://beta.fusee.jp/ (Win)<br/>［ ? ] |本文挿絵閲覧可<br />斜体不可<br/>調査中|
 |"espur Bookshelf":http://espur.jp/ (Win)<br/>［ Webkit? ] |△ 本文挿絵閲覧可<br />斜体がずれる<br />縦傍線が横向きでずれる<br/>画像幅max-width:100%が効かず次ページに表示される<br/>目次非対応？|
 |EPUBReader (Firefox Addon)<br/>非推奨 |× 縦書きできない？<br/>縦書きで作ると字下げ等が変<br/>目次nav.xhtmlは数字のみ表示|
 |"EpubCheck 3.0":http://code.google.com/p/epubcheck/ (Java)<br/> |iBooks向けチェック用ツール<br/>commons-compressの場合<br/>　entry.setMethod(STORED)とcrcとサイズを指定して出力しないと<br/>　mimetypeの後ろのバイナリ位置がずれてエラーになる<br/>　※STOREでmimettypeを格納するとzipで解凍エラーが出る|
