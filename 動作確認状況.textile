@@ -16,4 +16,4 @@ body { font-family: "CustomFont"; }</code></pre>font-familyに"MSゴシック"�
 |"FUSEe β":http://beta.fusee.jp/ (Win)<br/>［ ? ] |○ 本文挿絵閲覧可<br />斜体不可<br/>調査中|
 |"espur Bookshelf":http://espur.jp/ (Win)<br/>［ Webkit? ] |△ 本文挿絵閲覧可<br />斜体がずれる<br />縦傍線が横向きでずれる<br/>画像幅max-width:100%が効かず次ページに表示される<br/>目次非対応？|
 |EPUBReader (Firefox Addon)<br/>非推奨 |× 縦書きできない？<br/>縦書きで作ると字下げ等が変<br/>目次nav.xhtmlは数字のみ表示|
-|"EpubCheck 3.0":http://code.google.com/p/epubcheck/ (Java)<br/> |iBooks向けチェック用ツール<br/>mimetypeのバイナリ位置がエラーになる<br/>(commons.compressでの圧縮だと5バイトずれる？)|
+|"EpubCheck 3.0":http://code.google.com/p/epubcheck/ (Java)<br/> |iBooks向けチェック用ツール<br/>commons-compressの場合<br/>　entry.setMethod(STORED)とcrcとサイズを指定して出力しないと<br/>　mimetypeの後ろのバイナリ位置がずれてエラーになる|
