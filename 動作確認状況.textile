@@ -8,16 +8,17 @@
 かなり大きい画像も表示可能フォント変更可能
 はみ出した画像は2画面までスクロール可能
 文字の太字・斜体表示が可能(ゴシックはデフォルトフォント時のみ)|
-|×|テキストは上下に余白がつく
-行間指定ができない
+|×|テキスト表示時は上下にメニュー分の余白がつく
+行間調整ができない → ePub側で設定は可
 長いxhtmlは読み込みに時間がかかる
 ページ表記が%
 栞用にID付きのタグ出力が必要(id="kobo.1.1"形式)
 追加フォント使用時はUTF-16領域の外字フォントがデフォルトフォントで小さく表示
 4バイト(UTF-32)文字があると文字の後ろから行末まで表示されなくなる
 ファイル名先頭にダメ文字があると転送できない
-ファイル名にUTF-16文字があると開けない|
-|備<br/>考|目次はnav.xhtmlだが階層指定は目次画面に反映されない？|
+ファイル名にUTF-16文字があると開けない？|
+|備<br/>考|目次はnav.xhtmlだが階層指定は目次画面に反映されない？
+画面より小さい画像の拡大は min-width, min-height指定が必要|
 |Kobo Touch<br/>(拡張子が.epubの場合)
 ［ WebKit? ］
 非推奨 |×|左側の余白が広くなる
@@ -26,7 +27,7 @@
 cssでの余白や行間の調整は可能？
 目次はtoc.ncx|
 |/2^."Readium":http://readium.org/ (Win Chrome)
-［ "NetFront":http://jp.access-company.com/products/dpub/bookreader/ ］|○|外字が強力(いくつか文字が横向き)|
+［ "NetFront":http://jp.access-company.com/products/dpub/bookreader/ ］|○|外字が強力(ただしいくつか文字が横向き)|
 |×|初回読み込みが遅い
 3文字以上縦中横不可
 ローマ数字等の強制縦中横で左に回転|
@@ -53,8 +54,11 @@ body { font-family: "CustomFont"; }</code></pre>font-familyに"MSゴシック"�
 |"Adobe Digital Editions":http://www.adobe.com/jp/products/digital-editions.html/  2.0 (Win)
 ［ RMSDK ］ ||Sony Reader と同一の表示になるので動作確認に使える|
 |/3^."Kindle Previewer":http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765261 (Win)<br/>［ Webkit? ］ |○|画像はページ内に縮小される<br/>ファイル名にダメ文字があると変換できない<br/>改ページのない長いxhtmlも重くならない|
-|×|KindleGenでの変換が必要 (ファイルサイズも大きくなる)|
-|備<br/>考|目次はtoc.ncx<br/>表紙と目次ページはguideで指定したxhtml|
+|×|KindleGenでの変換が必要 (ファイルサイズも大きくなる)
+KF8で左右中央が聞かなくなった|
+|備<br/>考|目次はtoc.ncx
+表紙と目次ページはguideで指定したxhtml
+表紙はjpegのみ対応|
 
 |Sony Reader アプリ (Android) <br/>［ "RMSDK":http://www.est.co.jp/adobe/armsdk/ ］|×|余白が多く調整不可？<br/>xhtml毎の画像は見開きで左のみ|
 |Kinoppy (Android) |×|改ページのない長いxhtmlは表示できない<br/>非対応外字の後ろが行末まで文字化け<br />罫囲みが出ない|
