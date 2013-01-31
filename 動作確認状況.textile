@@ -73,19 +73,17 @@ KF8で左右中央が効かなくなった|
 表紙はjpegのみ対応|
 
 |/2^.Sony Reader アプリ (Android) <br/>［ "RMSDK":http://www.est.co.jp/adobe/armsdk/ ］|○|Readerに近い表示|
-|×|折り返して字下げ不可
-字下げ字詰め不可
-太字、斜体、ゴシック体不可
-余白が強制的につく
+|×|太字、斜体、ゴシック体不可
+余白が調整できない
 xhtmlが分かれていると見開きで左しか表示されない|
 |/2^."Kinoppy":http://bookwebplus.jp/ (Win, Android) |○|外字記号が表示される|
-|×|折り返して字下げ不可
-罫囲のinline-blockがinlineになる（Androidは新しい記法のみ異常）
+|×|罫囲のinline-blockがinlineになる（Androidは新しい記法のみ異常）
 左右中央(table方式)が表示されない
 窓見出し以下が消える
 割り注ができない(改行される)
 0x2000の空白が表示されてしまう
 文中の横書きが表示が崩れる
+字下げ字詰め不可
 ゴシック体不可|
 |"FUSEe β":http://beta.fusee.jp/ (Win)<br/>［ ? ] |？|斜体不可<br/>調査中|
 |"espur Bookshelf":http://espur.jp/ (Win)<br/>［ Webkit? ] |×|斜体がずれる<br />縦傍線が横向きでずれる<br/>画像幅max-width:100%が効かず次ページに表示される<br/>目次非対応？|
