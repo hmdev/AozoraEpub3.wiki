@@ -50,7 +50,7 @@ cssでの余白や行間の調整は可能？
 ローマ数字等の強制縦中横で左に回転|
 |/3^.Sony Reader T3
 1.1.00.18170
-［ "RMSDK":http://www.est.co.jp/adobe/armsdk/ ］改？
+［ "RMSDK":http://www.est.co.jp/adobe/armsdk/ 改？ ］
 最新ファームでほぼ完璧な表示になった|○|余白が少ない（下のページ数のみ）
 余白カット機能有り（全画面時のみ）
 余白や行間はCSSで指定可能 (@pageでは効かないのでhtmlかbodyで指定)
@@ -107,4 +107,5 @@ xhtmlが分かれていると見開きで左しか表示されない|
 |EPUBReader (Firefox Addon)<br/>非推奨 |×|縦書きできない？<br/>縦書きで作ると字下げ等が変<br/>目次nav.xhtmlは数字のみ表示|
 |"EpubCheck 3.0":http://code.google.com/p/epubcheck/ (Java)<br/> ||iBooks向けチェック用ツール<br/>mimetypeのファイルをSTOREで格納しないとエラー|
 
-<div style="width:800px;"></div>
+<div style="width:800px;">
+<br/></div>
