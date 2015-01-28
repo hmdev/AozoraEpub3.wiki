@@ -106,3 +106,5 @@ xhtmlが分かれていると見開きで左しか表示されない|
 |"espur Bookshelf":http://espur.jp/ (Win)<br/>［ Webkit? ] |×|斜体がずれる<br />縦傍線が横向きでずれる<br/>画像幅max-width:100%が効かず次ページに表示される<br/>目次非対応？|
 |EPUBReader (Firefox Addon)<br/>非推奨 |×|縦書きできない？<br/>縦書きで作ると字下げ等が変<br/>目次nav.xhtmlは数字のみ表示|
 |"EpubCheck 3.0":http://code.google.com/p/epubcheck/ (Java)<br/> ||iBooks向けチェック用ツール<br/>mimetypeのファイルをSTOREで格納しないとエラー|
+
+<div style="width:800px;"></div>
