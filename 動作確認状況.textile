@@ -18,7 +18,7 @@ FW 3.11
 縦書き中の横書き表示可
 縦書き中の横組み表示可
 横書きキャプション表示に対応
-ひらカナ＋濁点/半濁点の全角は自動で重ねて表示
+ひらカナ＋濁点/半濁点は自動で重ねて表示(結合文字は非対応)
 JavaScript利用可能|
 |×|テキスト表示時は上下にメニュー分の余白がつく
 FullScreenReading=trueでもテキストの余白が大きい
@@ -29,7 +29,7 @@ FullScreenReading=trueでもテキストの余白が大きい
 単語の選択がspanで括っていないとできない？
 追加フォント使用時はUTF-16領域の外字フォントがデフォルトフォントで小さく表示
 4バイト(UTF-32)文字があると文字の後ろから行末まで表示されなくなる
-濁点と半濁点の結合文字は非対応
+ひらカナ＋濁点/半濁点の結合文字は下に表示される
 ファイル名先頭にダメ文字があると転送できない
 ファイル名にUTF-16文字があると開けない？
 IVSがあると文字が表示されない？|
@@ -69,7 +69,8 @@ IVSつきの異体字表示にも対応
 フォント指定は READER/fonts にファイルをおいてcssで以下のパス指定で可能（最新ファームで未確認）
 <pre><code>@font-face {
   font-family: "CustomFont";
-  src: url("res:///ebook/fonts/../../mnt/sdcard/fonts/Dfpaburi.ttc");
+  src: url
+  ("res:///ebook/fonts/../../mnt/sdcard/fonts/Dfpaburi.ttc");
 }
 body { font-family: "CustomFont"; }</code></pre>font-familyに"MSゴシック"や存在しないフォントを指定でゴシック体表示になる |
 |"Adobe Digital Editions":http://www.adobe.com/jp/products/digital-editions.html/  3.0 (Win)
@@ -107,7 +108,8 @@ xhtmlが分かれていると見開きで左しか表示されない|
 |"FUSEe β":http://beta.fusee.jp/ (Win)<br/>［ ? ] |？|斜体不可<br/>調査中|
 |"espur Bookshelf":http://espur.jp/ (Win)<br/>［ Webkit? ] |×|斜体がずれる<br />縦傍線が横向きでずれる<br/>画像幅max-width:100%が効かず次ページに表示される<br/>目次非対応？|
 |EPUBReader (Firefox Addon)<br/>非推奨 |×|縦書きできない？<br/>縦書きで作ると字下げ等が変<br/>目次nav.xhtmlは数字のみ表示|
-|"EpubCheck 3.0":http://code.google.com/p/epubcheck/ (Java)<br/> ||iBooks向けチェック用ツール<br/>mimetypeのファイルをSTOREで格納しないとエラー|
+|"EpubCheck 3.0":http://code.google.com/p/epubcheck/ (Java)<br/> ||iBooks向けチェック用ツール<br/>mimetypeのファイルをSTOREで格納しないとエラー
+目次の階層構造がツリーになっていないとエラー|
 
 <div style="width:800px;">
 <br/></div>
