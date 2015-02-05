@@ -8,7 +8,7 @@ Kobo、Reader、KindlePreviewerのみ気づいた部分を2015/02に修正
 Kobo glo
 FW 3.11
 (拡張子が.kepub.epubの場合)
-［ "NetFront":http://jp.access-company.com/products/dpub/bookreader/ ］|○|大きい画像も表示可能
+［ "PUBLUS®":http://jp.access-company.com/products/dpub/publus/］|○|大きい画像も表示可能
 .fxl.kepub.epubで強制固定レイアウトで全画面表示可
 テキストも全画面表示可能（だが左右余白は設定できない）
 フォント変更可能 → ※ePub内のフォント指定が効かなくなる
@@ -30,9 +30,8 @@ FullScreenReading=trueでもフッタを消しても余白が大きい
 ファイル名先頭にダメ文字があると転送できない
 ファイル名にUTF-16文字があると開けない？
 IVSがあると文字が表示されない？|
-|漢<br/>字|Adobe-Japan1-6のみ表示可？(JIS第4水準も含まれる)
-追加フォント使用時は漢字フォントのいくつかが小さく表示
-4バイト(UTF-32)文字があると文字の後ろから行末まで表示されなくなる？|
+|漢<br/>字|Adobe-Japan1-6（JIS第4水準は全てと一部文字除く）に対応
+追加フォント使用時は漢字フォントのいくつかが小さく表示？|
 |備<br/>考|目次はnav.xhtmlだが階層指定は目次画面に反映されない？
 画面より小さい画像の拡大は min-width, min-height指定が必要
 横長の画像は上下中央に表示|
@@ -43,14 +42,13 @@ IVSがあると文字が表示されない？|
 点滅はないがページ送りはもっさり
 cssでの余白や行間の調整は可能？
 目次はtoc.ncx|
-|/2^."Readium":http://readium.org/ (Win Chrome)
-［ "NetFront":http://jp.access-company.com/products/dpub/bookreader/ ］|○|外字が強力(ただしいくつか文字が横向き)|
+|/2^."Readium":http://readium.org/ (Win Chrome)|○|外字が強力(ただしいくつか文字が横向き)|
 |×|初回読み込みが遅い
 3文字以上縦中横不可
 ローマ数字等の強制縦中横で左に回転|
 |/4^.Sony Reader T3
 1.1.00.18170
-［ "RMSDK":http://www.est.co.jp/adobe/armsdk/ 改？ ］
+［ "Adobe Reader Mobile SDK":http://www.est.co.jp/epub/epub ］
 最新ファームでほぼ完璧な表示になった|○|余白が少ない（下のページ数のみ）
 余白カット機能有り（全画面時のみ）
 余白や行間はCSSで指定可能 (@pageでは効かないのでhtmlかbodyで指定)
@@ -66,8 +64,8 @@ cssでの余白や行間の調整は可能？
 ページ移動できるまでに時間がかかる
 目次の表示が遅い
 斜体が右側が下に下がる|
-|漢<br/>字|Adobe-Japan1-6のみ表示可？(JIS第4水準も含まれる)
-IVSつきの異体字表示にも対応|
+|漢<br/>字|Adobe-Japan1-6（JIS第4水準は全てと一部文字除く）に対応
+IVSつきの異体字表示可能だが縦書きで文字が横に寝てしまう|
 |備<br/>考|目次はnav.xhmlに対応
 フォント指定は READER/fonts にファイルをおいてcssで以下のパス指定で可能（最新ファームで未確認）
 <pre><code>@font-face {
@@ -93,24 +91,15 @@ body { font-family: "CustomFont"; }</code></pre>font-familyに"MSゴシック"�
 max-width, max-heightが無効
 追加フォントだと太字と斜体にならない
 KF8で左右中央が効かなくなった？|
-|漢<br/>字|◎0x2A6FFまでの漢字やシンボルは全て表示可|
+|漢<br/>字|◎CJK統合漢字B(U+2A6DF)までの漢字やシンボルは全て表示可
+CJK互換漢字(U+2F800～U+2FA1D) も一部表示 |
 |備<br/>考|目次はtoc.ncx → 最近nax.xhmlに対応した？
 表紙と目次ページはguideで指定したxhtml
 表紙はjpegのみ対応 (小さいと怒られる)|
 
-|/2^.Sony Reader アプリ (Android) <br/>［ "RMSDK":http://www.est.co.jp/adobe/armsdk/ ］|○|Readerに近い表示|
-|×|太字、斜体、ゴシック体不可
-余白が調整できない
-xhtmlが分かれていると見開きで左しか表示されない|
-|/2^."Kinoppy":http://bookwebplus.jp/ (Win, Android) |○|外字記号が表示される|
-|×|罫囲のinline-blockがinlineになる（Androidは新しい記法のみ異常）
-左右中央(table方式)が表示されない
-窓見出し以下が消える
-割り注ができない(改行される)
-0x2000の空白が表示されてしまう
-文中の横書きが表示が崩れる
-字下げ字詰め不可
-ゴシック体不可|
+|/2^.Sony Reader アプリ (Android) |○|Readerと同じ表示|
+|×|余白が調整できない？|
+|"Kinoppy":http://bookwebplus.jp/ (Win, Android) |？||
 |"FUSEe β":http://beta.fusee.jp/ (Win)<br/>［ ? ] |？|斜体不可<br/>調査中|
 |"espur Bookshelf":http://espur.jp/ (Win)<br/>［ Webkit? ] |×|斜体がずれる<br />縦傍線が横向きでずれる<br/>画像幅max-width:100%が効かず次ページに表示される<br/>目次非対応？|
 |EPUBReader (Firefox Addon)<br/>非推奨 |×|縦書きできない？<br/>縦書きで作ると字下げ等が変<br/>目次nav.xhtmlは数字のみ表示|
