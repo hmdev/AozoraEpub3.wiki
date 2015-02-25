@@ -81,8 +81,11 @@ body { font-family: "CustomFont"; }</code></pre>font-familyに"MSゴシック"�
 漢字はJIS第4水準まで表示|
 |Adobe<br/>"Digital Editions":http://www.adobe.com/jp/solutions/ebook/digital-editions/download.html 4.0.3 (Win)
 ［ "RMSDK":https://www.est.co.jp/epub/rmsdk ］ ||○Windows版で縦書きできるようになった
-　→フォントとwriting-modeの指定？によっては問題なく表示される
-　→画像の拡大指定方法も特殊？
+　→フォントとwriting-modeの指定がうまくいかない
+　→CSS次第で問題なく表示できるっぽい？
+×SVGタグの画像は拡大されない
+×画像が縮小されない
+×画像の後ろに空白ページが入る
 ×よくフリーズする
 その他調査中|
 |/4^."Kindle Previewer":http://www.amazon.com/gp/feature.html?ie=UTF8&docId=1000765261 <br/>(Win)<br/>［ Webkit? ］ |○|画像はページ内に縮小される
